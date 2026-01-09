@@ -15,7 +15,7 @@ A sleek and interactive web app built with **Streamlit** that estimates house pr
 
 ## 🌐 Live Demo
 
-👉 [Click here to try the app](https://c2t8e7uscnxvfydbxtu6m3.streamlit.app/)  
+👉 [Click here to try the app](https://bengaluru-house-price-prediction-app-qclncsphmcblzfyybqscyj.streamlit.app/)  
 
 ---
 
